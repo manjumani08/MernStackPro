@@ -1,0 +1,7 @@
+.list{
+    background-color: #f0f0f0;   /* your preferred color */
+    padding: 10px;               /* space inside the li */
+    margin-bottom: 8px;          /* gap between li elements */
+    border-radius: 6px;          /* rounded corners (optional) */
+    list-style: none; 
+}

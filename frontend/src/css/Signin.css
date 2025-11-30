@@ -1,0 +1,38 @@
+.mainForm{
+    width : 400px;
+    height: 250px;
+    background-color: white;
+    border:1px solid gray;
+    border-radius: 12px;
+    margin:180px auto;
+    padding: 20px;
+}
+.input-box{
+    width:100%;
+    padding:15px;
+    margin-top:12px;
+    margin-bottom: 10px;
+    border-radius: 20px;
+    box-sizing: border-box;
+}
+.btn{
+    background-color: black;
+    color: white;
+    padding: 15px 32px;
+    border-radius: 45px;
+    font-size: 14px;
+    width: 100%;
+}
+.bg-img {
+    background-image: url('https://media.istockphoto.com/id/1271295493/photo/3d-render-of-living-room-with-sofa-and-vase-of-plant-on-wooden-floor-and-white-wall.jpg?s=612x612&w=0&k=20&c=PCrzl7kM8if0gMDBG9aqIoXU-nSiIdr3nG8S2MSBbpI=');
+    background-size: cover;       /* Make image cover full area */
+    background-position: center;  /* Keep it centered */
+    background-repeat: no-repeat;
+    width: 100vw;
+    height: 100vh;
+  
+    /* Center the login box */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }

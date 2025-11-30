@@ -1,0 +1,21 @@
+*{margin : 0 ; padding: 0; box-sizing: border-box;}
+.dvform {
+    width : auto ;
+    height : 80px;
+    background-color: darkorchid;
+    padding : 27px;
+}
+
+.form {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.input {
+    padding: 5px;
+    border-radius: 16px;
+}
+.btnf {
+    border-radius: 16px;
+    padding: 10px 10px;
+}
